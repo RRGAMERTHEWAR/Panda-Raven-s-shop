@@ -1,0 +1,8 @@
+{
+  "name": "Panda/Raven's Shop",
+  "description": "Minecraft item shop invoice maker with 50/50 payment tracking, Discord PNG and Markdown export, editable catalog, Google Workspace sync, and Gemini AI shop tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

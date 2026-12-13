@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: "Silkscreen", monospace;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-void: #09070F;
+  --color-obsidian: #120E1E;
+  --color-obsidian-elevated: #1A142B;
+  --color-obsidian-border: #2B2145;
+  --color-enchant: #A855F7;
+  --color-enchant-bright: #C084FC;
+  --color-gold: #F5B942;
+  --color-gold-soft: #FCD34D;
+  --color-ink: #F4F1FA;
+  --color-ink-muted: #9E94B8;
+}
+
+@layer base {
+  html {
+    background-color: #09070F;
+    color: #F4F1FA;
+    font-family: var(--font-sans);
+    letter-spacing: 0.008em;
+  }
+
+  h1, h2, .font-pixel {
+    font-family: var(--font-pixel);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle End-dimension surface scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #09070F;
+}
+::-webkit-scrollbar-thumb {
+  background: #2B2145;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3F2F66;
+}
